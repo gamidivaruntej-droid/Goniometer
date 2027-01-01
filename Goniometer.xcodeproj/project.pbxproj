@@ -1,0 +1,18 @@
+// !$*UTF8*$!
+{archiveVersion = 1; classes = {}; objectVersion = 77; objects = {
+A10000000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Goniometer.app; sourceTree = BUILT_PRODUCTS_DIR;};
+A10000000000000000000002 = {isa = PBXFileSystemSynchronizedRootGroup; path = Goniometer; sourceTree = "<group>";};
+A10000000000000000000003 = {isa = PBXGroup; children = (A10000000000000000000002, A10000000000000000000004); sourceTree = "<group>";};
+A10000000000000000000004 = {isa = PBXGroup; children = (A10000000000000000000001); name = Products; sourceTree = "<group>";};
+A10000000000000000000005 = {isa = PBXNativeTarget; name = Goniometer; productName = Goniometer; productReference = A10000000000000000000001; productType = "com.apple.product-type.application"; buildConfigurationList = A1000000000000000000000B; buildPhases = (A10000000000000000000007, A10000000000000000000008, A10000000000000000000009); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A10000000000000000000002);};
+A10000000000000000000006 = {isa = PBXProject; mainGroup = A10000000000000000000003; productRefGroup = A10000000000000000000004; buildConfigurationList = A1000000000000000000000A; targets = (A10000000000000000000005); projectDirPath = ""; projectRoot = ""; hasScannedForEncodings = 0; knownRegions = (en, Base); developmentRegion = en;};
+A10000000000000000000007 = {isa = PBXSourcesBuildPhase; files = ();};
+A10000000000000000000008 = {isa = PBXFrameworksBuildPhase; files = ();};
+A10000000000000000000009 = {isa = PBXResourcesBuildPhase; files = ();};
+A1000000000000000000000A = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000C, A1000000000000000000000D); defaultConfigurationName = Release;};
+A1000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000E, A1000000000000000000000F); defaultConfigurationName = Release;};
+A1000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ONLY_ACTIVE_ARCH = YES;}; name = Debug;};
+A1000000000000000000000D = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES;}; name = Release;};
+A1000000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.Goniometer; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; INFOPLIST_KEY_NSMotionUsageDescription = "Measures your bending angle."; TARGETED_DEVICE_FAMILY = 1;}; name = Debug;};
+A1000000000000000000000F = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.example.Goniometer; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; INFOPLIST_KEY_NSMotionUsageDescription = "Measures your bending angle."; TARGETED_DEVICE_FAMILY = 1;}; name = Release;};
+}; rootObject = A10000000000000000000006;}
